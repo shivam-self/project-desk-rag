@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project Desk · Knowledge assistant</title>
+<style>
+:root{font:17px/1.55 system-ui;color:#142f36;background:#f1f6f4}body{margin:0}main{max-width:790px;margin:6vh auto;padding:24px}h1{font:500 clamp(40px,8vw,70px)/1.05 Georgia;margin:.4em 0}form,article{background:white;border:1px solid #c4d6d2;border-radius:14px;padding:22px;margin:16px 0}input,button{font:inherit;border-radius:8px;padding:10px;border:1px solid #98b5ad}input{box-sizing:border-box;width:100%;margin:8px 0 12px}button{cursor:pointer;background:#175a4e;color:white}button:disabled{opacity:.5}nav button{background:transparent;color:#175a4e;margin:4px}summary{cursor:pointer}li{margin:.6em 0}small{color:#45655f}
+</style>
+<main><small>Project Desk / Knowledge assistant</small><h1>Ask the project desk.</h1><p>Explore a fictional robotics lab. Answers use its sample SQLite records.</p>
+<nav aria-label="Example questions"><button>Which team leads Orbit?</button><button>What is the key challenge for Orbit?</button><button>How many students attended Rover Lab?</button></nav>
+<form><label for="question">Your question</label><input id="question" required maxlength="500" autocomplete="off"><button id="ask">Ask agent</button></form>
+<div role="status" id="status"></div><section id="history"></section></main>
+<script src="https://cdn.jsdelivr.net/npm/sql.js@1.13.0/dist/sql-wasm.js"></script>
+<script type="module" src="./app.js"></script></html>
+
